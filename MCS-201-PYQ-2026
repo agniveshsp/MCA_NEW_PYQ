@@ -1,0 +1,414 @@
+# MCS-201 : Programming in C and Python — PYQ Question Bank (Dec 2021 – Jun 2026)
+
+#mcs201 #pyq #ignou
+
+**Format of every paper:** 100 marks, 3 hrs. Q1 compulsory + any 3 of the remaining 4.
+
+**Legend:** `D21` = Dec 2021 · `D22` = Dec 2022 · `D23` = Dec 2023 · `J24` = Jun 2024 · `D24` = Dec 2024 · `J25` = Jun 2025 · `D25` = Dec 2025 · `J26` = Jun 2026 Format: `Paper Qno (marks)`. Total = 8 papers.
+
+---
+
+## Frequency Summary (most repeated first)
+
+| #   | Topic                                                                     | Times asked                 | Papers                                           |
+| --- | ------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------ |
+| 1   | Co-routines vs Sub-routines / Threads / Cooperative multitasking          | 8                           | all 8 papers                                     |
+| 2   | Package / Module / Library / Framework (+ creating a package)             | 9 (8 papers)                | all 8 papers                                     |
+| 3   | Call by Value / Call by Reference (C)                                     | 7                           | D21, D22, D23, J24, D24, J25, J26                |
+| 4   | Python file handling programs                                             | 7                           | D21, D22, J24 (x2), J25, D25, J26                |
+| 5   | C file handling (fseek, rewind, ftell, fread, fwrite, copy file)          | 7                           | D21, J24 (x2), D24 (x2), D25, J26                |
+| 6   | Mutable vs Immutable; Lists / Tuples / Dictionaries                       | 8                           | D21, D22, D23, D24, J25, D25, J26 (x2)           |
+| 7   | Overloading vs Overriding (Python)                                        | 5 (+1 operator overloading) | D21, J24, D24, J25, D25                          |
+| 8   | Structure vs Union (C)                                                    | 5                           | D21, D22, D23, D24, D25                          |
+| 9   | Lambda functions                                                          | 5                           | D21, J24, D24, J25, D25                          |
+| 10  | Recursion vs Iteration (recursive C programs)                             | 5                           | D21, D23, J24, J25, D25                          |
+| 11  | Typedef / Typecast / sizeof / enum                                        | 5                           | D22, D23, J25, D25, J26                          |
+| 12  | Types of errors (syntax, semantic, logical, runtime)                      | 5                           | D21, D23, D24, J25, D25                          |
+| 13  | Algorithm + Flowchart programs (Fibonacci x4, Factorial x3, Slope x2 ...) | 11                          | D21, D22, D23, J24 (x2), D24, J25 (x2), D25, J26 |
+| 14  | Looping constructs (syntax + flowchart, while vs do-while)                | 4                           | D21, D22, J24, D24                               |
+| 15  | Break vs Continue                                                         | 4                           | D21, D23, D24, D25                               |
+| 16  | Decorators                                                                | 4                           | D23, D24, J25, J26                               |
+| 17  | Generators                                                                | 4                           | D22, D23, J25, J26                               |
+| 18  | Database connectivity (connect(), cursor, create DB/table)                | 5                           | D21, D22, D23 (x2), J25                          |
+| 19  | Iterators vs Iterables                                                    | 3                           | D22, D23, J25                                    |
+| 20  | map() function                                                            | 3                           | D21, J24, J25                                    |
+| 21  | Buffered vs Unbuffered I/O                                                | 3                           | D21, D23, J25                                    |
+| 22  | C string programs (palindrome x3, concat x2, length x2 ...)               | 3+                          | D22, J24, J26 ...                                |
+| 23  | Python libraries (Pandas, NumPy, Matplotlib, TensorFlow, Keras)           | 3                           | D22, D25, J26                                    |
+| 24  | C-Python / C vs Python                                                    | 3                           | D21, J24, D25                                    |
+| 25  | Jython                                                                    | 2                           | D22, D23                                         |
+| 26  | Storage classes                                                           | 2                           | D23, J24                                         |
+| 27  | Functions and its types (C)                                               | 2                           | D22, D23                                         |
+| 28  | Structure-based C programs (student / employee)                           | 2                           | D25, J26                                         |
+| 29  | Leap year (Python)                                                        | 2                           | D24, J26                                         |
+| 30  | One-off questions                                                         | 1 each                      | see Tier 4                                       |
+
+> Quick take: Topics 1–12 are the "must-do" list. Co-routines and Package/Module have appeared in **every single paper**.
+
+---
+
+# TIER 1 — Asked 5 or more times
+
+## 1. Co-routines vs Sub-routines / Threads / Cooperative multitasking — x8 (every paper)
+
+- **D21 Q5(b) (10):** Differentiate between the following with the help of suitable example for each: (i) Co-routines and subroutines[[Co-Routines Vs Sub Routine vs Threads#**(i) Co-routines and Subroutines**]]]
+- (ii) Co-routines and threads [[Co-Routines Vs Sub Routine vs Threads#**(ii) Co-routines and Threads**]]][[Co-Routines Vs Sub Routine vs Threads#**How do co-routines support cooperative multitasking in Python?**]]
+- **D22 Q1(h) (5):** What are co-routines? How do co-routines support cooperative multitasking in Python? 
+- **D23 Q1(g) (6):** What are Co-routines? Explain, how the co-routines support cooperative multitasking in Python.
+- **J24 Q2(c) (8):** In context of Python, differentiate the following: (i) Co-routines and Subroutines (ii) Co-routines and Threads
+- **D24 Q5(i) (5, part of 4x5=20):** Differentiate between the following: (i) Co-routines and Subroutines
+- **J25 Q1(h) (5):** What are the co-routines in Python? How do they differ from subroutines?
+- **D25 Q5(b) (5+5, any two):** Differentiate between any two of the following: (i) Sub-routine vs. Co-routine 
+- (ii) -Method Overloading vs. Method Overriding [[Co-Routines Vs Sub Routine vs Threads#**Method Overloading vs. Method Overriding (Python)**]]
+(iii) Module vs. Script [[Co-Routines Vs Sub Routine vs Threads#**Module vs. Script (Python)**]]
+- **J26 Q5(b) (4 x 2½ = 10):** Write short notes on the following: 
+
+- (i) Decorators[[Co-Routines Vs Sub Routine vs Threads#**(i) Decorators**]]
+- (ii)Generators [[Co-Routines Vs Sub Routine vs Threads#**(ii) Generators**]]
+- (iii)
+- Sub-routines (iv) Co-routines
+
+## 2. Package / Module / Library / Framework — x9 (all 8 papers)
+
+**Relation between Framework, Library, Package, Module (x4)**
+
+- **D21 Q1(e) (5):** What is C-Python? Briefly discuss the relation between framework, library, package and module in Python.
+- **D23 Q2(c) (8):** Discuss the following terms in context of python. (Give example for each): (i) Framework (ii) Library (iii) Package (iv) Module. Also, give relation between them.
+- **J24 Q5(a) (8):** What is a package in Python? How does it relate to module, library and framework? Write the steps to create a package in Python. Also, illustrate the application of these steps with suitable example code in Python.
+- **D24 Q4(b) (10):** Briefly discuss the interrelation between Framework, Library, Package and Module in Python. Give suitable example for each.
+
+**Package vs Module (x3)**
+
+- **D22 Q1(e) (5):** What is Jython? How does Jython work? Compare module and package in context of Python.
+- **J25 Q1(e) (5):** Differentiate between package and module in Python. Give an example for each.
+- **J26 Q3(a)(ii) (5):** What is a Module in Python? How does it differ from package? Give an example for each.
+
+**Creating a package with code (x1 more, plus J24 above)**
+
+- **D24 Q2(b) (10):** Write steps and Python code to create a package named 'Area' and create 3 modules in this package i.e. 'Area.' The modules may be named as square, circle and rectangle, each having a function to calculate area of square, circle and rectangle respectively. Import the module in separate location and use the functions.
+
+**Module vs Script (x1)**
+
+- **D25 Q5(b)(iii)** — see Co-routines group above (Module vs. Script).
+
+## 3. Call by Value / Call by Reference (C) — x7
+
+- **D21 Q1(d) (5):** Explain the concept of call by reference, with suitable code in C. Give advantage and disadvantage of call by reference.
+- **D22 Q5(a) (10):** Briefly discuss the concept of "Call by value" and "Call by reference". Give example code in C for each. Support your code with suitable comments.
+- **D23 Q1(e) (6):** Explain the concept of call by reference, with suitable code in C. Compare it with call by value mechanism.
+- **J24 Q1(e) (6):** Explain the concept of call by value, with suitable code in C. Give advantage and disadvantage of call by value.
+- **D24 Q1(c) (5):** Illustrate the concept of "Call by Reference" with suitable code in C. Also give one advantage and one disadvantage of "Call by Reference."
+- **J25 Q1(c) (5):** Illustrate the concept of "call by value" with suitable code in C. Also give one advantage and one disadvantage of call by value.
+- **J26 Q1(b) (5):** Differentiate between 'Call-by-Value' and 'Call-by-Reference' in C, with suitable program segments in C.
+
+## 4. Python File Handling Programs — x7
+
+- **D21 Q2(b) (10):** Write Python code to perform the following: (i) Reading data from a file (ii) Creating a file and add content to it. Support your code with suitable comments.
+- **D22 Q5(b) (10):** Write Python code to perform the following: (i) Copy a file first.txt to second.txt (ii) Reading a file (iii) Writing to a file (iv) Appending content to a file
+- **J24 Q3(b) (7):** Write Python code to perform the following: (i) Reading data from a file (ii) Creating file and add content to it
+- **J24 Q4(c) (10):** Write Python code to perform the following: (i) Copy content of file first.txt to second.txt (ii) Reading a file (iii) Writing a file (iv) Appending a file
+- **J25 Q4(a) (10):** Write Python code to perform the following tasks: (i) Create a file and add contents to it. (ii) Copying a file to another file. (iii) Deleting a file. (iv) To display size of file in bytes. (v) To display first n lines from a file, where n is given by user.
+- **D25 Q4(a) (5+5):** Write a Python code and supporting algorithm to perform the following: (i) Display frequency of each word in a file. (ii) Display last n lines from a file, where n is given by the user.
+- **J26 Q4(a)(i) (5):** Write python code and supporting algorithm to perform the following: (i) Display first n lines from a file, n is user input. _(part (ii) is leap year, see Tier 3)_
+
+## 5. C File Handling — x7
+
+**Random vs Sequential access, fseek(), rewind() (x3)**
+
+- **D21 Q4(a) (10):** Differentiate between Random access and Sequential access of files in C. Discuss the syntax and role of fseek( ) and rewind( ) function, while accessing any file.
+- **J24 Q3(a) (7):** Differentiate between Random access and Sequential access of files in C. Discuss the syntax and role of fseek( ) and rewind( ) function, while accessing any file randomly.
+- **D24 Q5(iii) (5, part of 4x5=20):** Differentiate between the following: (iii) Random Access and Sequential Access of files
+
+**Copy one file to another in C (x2)**
+
+- **J24 Q4(a) (6):** Write a program in C to copy the content of one text file to another text file. Support your program with suitable comments.
+- **D24 Q4(a) (10):** Write a program in C to copy the content of one file to another file. Support your program with suitable comments.
+
+**Other C file functions (x1 each)**
+
+- **D25 Q2(b)(i) (5):** Write a short note on fread and fwrite commands in C (for file handling). Illustrate with the help of a program segment.
+- **J26 Q2(b)(i) (5):** Write short notes on fseek and ftell functions in C programming. Also illustrate both with program segment.
+
+## 6. Mutable vs Immutable; Lists / Tuples / Dictionaries — x8
+
+**Mutable vs Immutable (x4)**
+
+- **D21 Q1(f) (5):** Differentiate between mutable and immutable data types in Python. Briefly discuss the following data types of Python: (i) Lists (ii) Tuples (iii) Dictionaries
+- **D23 Q1(d) (5):** How do Mutable data types differ from Immutable data types? Briefly discuss the syntax and utility of the following data types in python: (i) Lists (ii) Tuples (iii) Dictionaries
+- **D24 Q5(ii) (5, part of 4x5=20):** Differentiate between the following: (ii) Mutable and Immutable data types
+- **J25 Q1(f) (5):** What are immutable objects in Python? How do they differ from the mutable objects? List the data types under each category (i.e. mutable and immutable).
+
+**Lists / Tuples related (x4)**
+
+- **D22 Q4(b) (10):** What are lists? How do lists differ from arrays? What do you understand by the term "Lists are mutable but tuples are immutable"? Write syntax for creation of list and accessing the last element of the list.
+- **D25 Q1(g) (5):** What is a List in Python? How does a list differ from tuple in Python? Illustrate both with suitable example code in Python.
+- **J26 Q1(g) (5):** What is indexing of list in Python? How does it differ from slicing of list? Give example code to perform indexing and slicing of list in Python.
+- **J26 Q1(h) (5):** What is a Tuple in Python? Can tuple be converted to Dictionary? Give examples for both.
+
+## 7. Overloading vs Overriding (Python) — x5 (+1 operator overloading)
+
+- **D21 Q1(h) (5):** Compare overloading and overriding in Python. Give suitable example code for each.
+- **J24 Q1(d) (5):** What is overloading and overriding in Python? Give suitable example code for each.
+- **D24 Q5(iv) (5, part of 4x5=20):** Differentiate between the following: (iv) Overloading and Overriding
+- **J25 Q1(g) (5):** Differentiate between the concept of method overloading and method overriding in Python. Give suitable example for each.
+- **D25 Q5(b)(ii) (5, any two):** Method Overloading vs. Method Overriding _(see full question under Co-routines group)_
+- _Related:_ **D24 Q1(g) (5):** What is operator overloading? How is it achieved in Python? Discuss with the help of a suitable example.
+
+## 8. Structure vs Union (C) — x5
+
+- **D21 Q5(a) (10):** Compare any two of the following (give suitable C code for each): (i) Buffered I/O and Unbuffered I/O (ii) Break and Continue Statement (iii) Structure and Union
+- **D22 Q1(b) (5):** Differentiate between the structure and union construct in C. Write suitable code for each.
+- **D23 Q2(a) (7):** Differentiate between Structure and Union constructs in C. Write suitable code for each.
+- **D24 Q1(d) (5):** Differentiate between Structure and Union in C. Give suitable example code segment for each.
+- **D25 Q3(a)(ii) (5):** What is union in C? How does it differ from structure? Give suitable example for each. _(part (i) is string concat, see C string programs)_
+
+## 9. Lambda Functions — x5
+
+- **D21 Q3(b) (10):** What are Lambda functions? How do Lambda functions differ from Built-in functions? Write lambda function to calculate cube of a number. Also write the program to find cube of a number without using lambda function.
+- **J24 Q1(c) (6):** What are lambda functions? Discuss the utility of lambda functions. Write lambda function in Python to calculate cube of a number, entered by the user.
+- **D24 Q1(f) (5):** Explain Lambda functions, with the help of a suitable code in Python.
+- **J25 Q5(i) (part of 5x4=20, any five):** Write short notes on any five of the following: (i) Lambda functions (ii) Decorators (iii) Iterators (iv) Generators (v) Map function (vi) Unbuffered I/O (vii) Array of pointers
+- **D25 Q1(h) (5):** What is a Lambda function in Python? How does Lambda function differ from function in Python? Give an example for each.
+
+## 10. Recursion vs Iteration (recursive C programs) — x5
+
+- **D21 Q1(a) (5):** Differentiate between Recursion and Iteration. Give suitable code in C for each.
+- **D23 Q1(b) (6):** Write recursive and iterative program in C, to find factorial of a number entered by the user.
+- **J24 Q1(b) (6):** Write recursive and iterative code in C, to find sum of numbers from zero to n, where n is the number entered by the user.
+- **J25 Q1(d) (5):** Compare recursion with iteration. Write recursive code in C to find sum of 0 to n where 'n' is an integer.
+- **D25 Q2(b)(ii) (5):** Write a recursive C program to calculate power of a number (x^n), without using an in-built function. _(part (i) is fread/fwrite)_
+
+## 11. Typedef / Typecast / sizeof / enum (C) — x5
+
+- **D22 Q1(c) (5):** Compare the term typedef and typecast in C. Give suitable code for each. Also discuss utility of both.
+- **D23 Q1(f) (6):** Compare the terms Typedef and Typecast in C. Give suitable code for each. Also discuss utility of both.
+- **J25 Q3(a) (10):** Briefly discuss the utility of the following in C programming. Give example code for each: (i) Enumerated data types (ii) Typedef (iii) Typecasting (iv) Sizeof operation
+- **D25 Q1(c) (5):** What is a typecast operator? Discuss the syntax of typecast operator. Give output of the following code:
+    
+    ```c
+    main( )
+    {
+      int num = 5;
+      printf ("num = %f ", (float) num/3);
+    }
+    ```
+    
+- **J26 Q1(a) (5):** What is the sizeof operator? Discuss its syntax. Give output for the following code:
+    
+    ```c
+    main ( )
+    { int num = 5;
+      printf ("num = %d size in bytes = %d", num, sizeof (num));
+    }
+    ```
+    
+
+## 12. Types of Errors — x5
+
+**Syntax vs Semantic (x3)**
+
+- **D21 Q1(c) (5):** How does syntax error differ from semantic error? Give suitable example for each.
+- **D23 Q2(b) (5):** Differentiate between syntax error and semantic error. Give example for each.
+- **J25 Q1(a) (5):** Describe syntax errors and semantic errors, with suitable example code in C for each.
+
+**Logical vs Runtime (x2)**
+
+- **D24 Q1(a) (5):** Describe Logical errors and Runtime errors, with suitable example code in C, for each.
+- **D25 Q1(b) (5):** What is a Logical error? How is it different from Runtime error? Give suitable examples of each in a C program.
+
+## 13. Algorithm + Flowchart Programs — x11
+
+**Fibonacci (x4)**
+
+- **D22 Q1(a) (5):** Draw flowchart and write algorithm to print Fibonacci series upto the number of terms entered by the user.
+- **D23 Q1(a) (5):** Draw flow chart and write algorithm to print Fibonacci series upto the number of terms entered by the user.
+- **J25 Q3(b)(i) (5):** Write program in Python to: Display the Fibonacci sequence upto nth term provided by user. _(part (ii) is prime check, see Tier 4)_
+- **J26 Q2(b)(ii) (5):** Write a C program to generate fibonacci series: f(n) = f(n – 1) + f(n – 2), where n is given by user. Also, draw flow chart for the same.
+
+**Factorial (x3; recursive version is in Group 10)**
+
+- **D21 Q1(b) (5):** Compare flowchart and algorithm. Draw flowchart to find factorial of a number entered by user.
+- **J24 Q1(a) (5):** Draw flowchart and write algorithm to print factorial of a number entered by the user.
+- **J25 Q2(a) (10):** Draw a flowchart to find factorial of a number, entered by the user. Also, write algorithm for the same. Transform your algorithm into a suitable code in C. Support your code with suitable comments.
+
+**Slope of a line segment (x2)**
+
+- **D22 Q2(a) (10):** Write an algorithm to find the slope of a line segment whose end point coordinates are (x1, y1) and (x2, y2). The algorithm gives output whether the slope is positive, negative or zero. Transform your algorithm into C program. Note: Slope = (y2 – y1)/(x2 – x1).
+- **J24 Q5(b) (8):** Write an algorithm to find the slope of a line segment whose input comprises of the end point coordinates i.e. (x1, y1) and (x2, y2), and output comprises of the slope of line (which may be positive, negative or zero). Transform your algorithm into C program. Support your code with suitable comments. {Note: Slope of line segment = (y2 – y1)/(x2 – x1)}
+
+**Others (x1 each)**
+
+- **D24 Q2(a) (10):** Draw flow chart to find maximum of the three numbers entered by the user. Also, write algorithm for the same. Transform your algorithm into a suitable code in C. Support your code with suitable comments.
+- **D25 Q1(a) (5):** What do you mean by an algorithm? Mention important features that must be present in the algorithm.
+
+---
+
+# TIER 2 — Asked 3 or 4 times
+
+## 14. Looping Constructs — x4
+
+- **D21 Q3(a) (10):** List various looping control statements. Write syntax of each statement. Also draw flowchart for each statement.
+- **D22 Q3(a)(i) (5, short notes):** Write short notes on the following: (i) Looping constructs and its types in C (ii) Functions and its types in C. Give suitable example for each. _(part (ii) see Group 27)_
+- **J24 Q3(c) (6):** Write syntax for various looping controls. Also draw flowchart of each, to exhibit their respective execution of statements.
+- **D24 Q3(a)(ii) (5):** Differentiate between the following (Give suitable code in C): (ii) While and do-while loops
+
+## 15. Break vs Continue — x4
+
+- **D21 Q5(a)(ii)** — option in "Compare any two" question (full text in Group 8).
+- **D23 Q1(c) (6):** Compare Break and Continue statement, illustrate the use of both statements through a suitable code in python.
+- **D24 Q3(a)(i) (5):** Differentiate between the following (Give suitable code in C): (i) Break and Continue
+- **D25 Q1(d) (5):** Compare break and continue statements in C. Give suitable example code for each statement.
+
+## 16. Decorators (Python) — x4
+
+- **D23 Q5(c) (10):** Write short notes on the following (give utility of each): (i) Storage classes in C (ii) Decorators in Python (iii) Cursor objects (iv) Functions and its types
+- **D24 Q1(h) (5):** Briefly discuss the concept of Decorators in Python. Also discuss the utility of Decorators with suitable code in Python.
+- **J25 Q5(ii)** — in short-notes question (full text in Group 9).
+- **J26 Q5(b)(i)** — in short-notes question (full text in Group 1).
+
+## 17. Generators (Python) — x4
+
+- **D22 Q1(f) (5):** What are generators in Python? Compare generators and lists. Also discuss utility of generators in Python.
+- **D23 Q5(a) (5):** What are Generators in Python? Compare Generators and Lists. Also, discuss the utility of Generators in Python.
+- **J25 Q5(iv)** — in short-notes question (full text in Group 9).
+- **J26 Q5(b)(ii)** — in short-notes question (full text in Group 1).
+
+## 18. Database Connectivity (Python + MySQL) — x5
+
+- **D21 Q4(b) (10):** What are Cursor Objects? Briefly discuss the utility of cursor objects. Write Python code for a cursor to execute the SQL query, to print the version of database. Support your program with suitable comments.
+- **D22 Q3(b) (10):** Discuss the connect( ) method of MySQL Connector interface. List the arguments involved with connect( ) method. Write Python code to create database student_DB and to connect to student_DB (make suitable assumptions wherever necessary).
+- **D23 Q4(c) (10):** Discuss the function of connect( ) method of MySQL Connection interface in Python. List the arguments involved in the connect( ) method. Write a python code to create database Employee_DB and prepare connection to Employee_DB. (Make suitable assumptions wherever necessary).
+- **D23 Q5(c)(iii)** — Cursor objects, in short-notes question (full text in Group 16).
+- **J25 Q2(b) (5+5):** Write Python code to perform the following tasks: (i) Create a database "Emp_DB". (ii) Create a table "Employee" in database Emp_DB with columns First_Name, Last_Name, Age, Income. Support your code with suitable comments.
+
+## 19. Iterators vs Iterables — x3
+
+- **D22 Q1(g) (5):** What are iterators in Python? How do iterators differ from iterables? Give example of each.
+- **D23 Q3(d) (5):** What are iterators? How do iterators differ from iterables? Give example for each.
+- **J25 Q5(iii)** — in short-notes question (full text in Group 9).
+
+## 20. map() Function — x3
+
+- **D21 Q1(g) (5):** What does map( ) function do? Write a program in Python to print the square of the numbers present in the list, by using map( ) function.
+- **J24 Q1(f) (6):** Briefly discuss the syntax and functionality of map( ) function in Python. Write a program in Python to print the square of the numbers present in the list, using map( ) function.
+- **J25 Q5(v)** — in short-notes question (full text in Group 9).
+
+## 21. Buffered vs Unbuffered I/O — x3
+
+- **D21 Q5(a)(i)** — option in "Compare any two" question (full text in Group 8).
+- **D23 Q4(a) (5):** Compare Buffered I/O with Unbuffered I/O in C.
+- **J25 Q5(vi)** — Unbuffered I/O, in short-notes question (full text in Group 9).
+
+## 22. C String Programs — x3 palindrome, x2 concat, x2 length
+
+**Palindrome (x3)**
+
+- **D22 Q1(d) (5):** Write a program in C to verify that the string entered by the user is palindrome or not. Support your program with suitable comments.
+- **J24 Q4(b) (4):** Write a program in C to verify that the string entered by the user is a palindrome or not. Support your program with suitable comments.
+- **J26 Q1(c) (5):** Write a program in C to check whether the string entered by the user is a palindrome or not. Support your code with suitable comments.
+
+**Concatenate two strings (x2)**
+
+- **J25 Q1(b) (5):** Write a program in C to concatenate two strings without using strcat( ) function. Support your code with suitable comments.
+- **D25 Q3(a)(i) (5):** Write a C program to input two strings and concatenate them. Calculate the length of the resultant string without using built-in function.
+
+**String length (x2)**
+
+- **D24 Q1(b) (5):** Write a program in C to find the length of a string, without using strlen( ) function. Support your code with suitable comments.
+- **D25 Q3(a)(i)** — see above (concat + length).
+
+**Other string questions (x1 each)**
+
+- **J25 Q4(b) (10):** Briefly discuss the utility of the following Built-in string functions: (i) strstr (ii) strupr (iii) strncat (iv) strchr (v) strset (vi) strncmp (vii) strncpy (viii) strspn (ix) strrev (x) strlwr
+- **J26 Q3(a)(i) (5):** Write a C program to input a string and perform conversion of upper case letters to lower case. Support your program with suitable comments.
+
+## 23. Python Libraries — x3 (different library each time)
+
+- **D22 Q2(b) (10):** What are Pandas? Write steps to import, read and print a CSV file using Pandas. Also, transform your steps in to suitable code in Python.
+- **D25 Q1(f) (5):** Briefly discuss Tensor flow and Keras libraries in Python. Give the utility of both libraries in Python.
+- **J26 Q1(f) (5):** Briefly discuss Numpy and Matplotlib libraries in Python. Give utilities of each one of them.
+
+## 24. C-Python / C vs Python — x3
+
+- **D21 Q1(e)** — C-Python, in package question (full text in Group 2).
+- **J24 Q5(c) (4):** Compare C and Python, as programming languages.
+- **D25 Q1(e) (5):** What is C-Python? Compare Python with C programming language.
+
+---
+
+# TIER 3 — Asked 2 times
+
+## 25. Jython — x2
+
+- **D22 Q1(e)** — Jython + module vs package (full text in Group 2).
+- **D23 Q3(b) (5):** What is Jython? How does Jython work?
+
+## 26. Storage Classes (C) — x2
+
+- **D23 Q5(c)(i)** — in short-notes question (full text in Group 16).
+- **J24 Q2(a) (8):** What are storage classes? How do storage classes differ from data types in C? Discuss all four types of storage classes.
+
+## 27. Functions and its types (C) — x2
+
+- **D22 Q3(a)(ii)** — in short-notes question (see Group 14).
+- **D23 Q5(c)(iv)** — in short-notes question (full text in Group 16).
+
+## 28. Structure-based C Programs — x2 (same pattern)
+
+- **D25 Q3(b) (10):** Using structures, write a C program to accept data of five students containing their enrollment number, name, subjects, marks. Each student scores marks in five subjects. Calculate total marks of each student and find out who has scored the highest marks among all.
+- **J26 Q3(b) (10):** Using structures write a C program to accept data of 5 employees containing their employee id, name, number of days worked and respective wages. Each employee salary is computed based on the number of days worked and respective wages. Find out which employee has the highest salary among all. Support your code with suitable comments.
+
+## 29. Leap Year (Python) — x2
+
+- **D24 Q3(b)(ii) (5):** Check if a given year is a leap year or not?
+- **J26 Q4(a)(ii) (5):** To check whether a given year is a leap year or not. (with supporting algorithm)
+
+---
+
+# TIER 4 — Asked once (one-offs)
+
+## C programs
+
+- **D21 Q2(a) (10):** What are different data types in C? Explain use of these data types with the help of a C program.
+- **D22 Q4(a) (10):** Write a program in C to calculate the product of two matrices. Support your code with suitable comments.
+- **D23 Q4(b) (5):** Write a program in C to generate the following pattern:
+    
+    ```
+    *
+    * *
+    * * *
+    * * * *
+    ```
+    
+- **J24 Q1(g) (6):** Write a program in C to determine simple interest and compound interest. Make suitable assumptions and support your code with suitable comments.
+- **D25 Q2(a) (10):** Write a program in C to count the number of digits and find sum of all the digits in a five-digit integer number entered by the user. Support the program with suitable comments.
+- **J26 Q2(a) (10):** Write a program in C to calculate the area and perimeter of a circle whose radius is entered by the user. Support the program with suitable comments.
+
+## C concepts
+
+- **D23 Q3(a) (5):** Discuss the relation between arrays and pointers. Give suitable example in support of your discussion.
+- **D23 Q3(c) (5):** Compare Global variables with Local variables. Give suitable example for each.
+- **D23 Q5(b) (5):** In C, how && operator differs from & operator? Support your comparison with suitable code in C.
+- **J24 Q2(b) (4):** Differentiate between static variable and dynamic variable. Give suitable example for each.
+- **J25 Q5(vii)** — Array of pointers, in short-notes question (full text in Group 9).
+- **J26 Q1(d) (5):** What is GOTO statement in C? Give suitable example code for this statement. Is it advantageous to use GOTO statement in C program?
+
+## Python programs / concepts
+
+- **D24 Q1(e) (5):** Write a program in Python to swap two numbers entered by the user, without using temporary variable. Support your code with suitable comments.
+- **D24 Q3(b)(i) (5):** Write program in Python to find sum of all odd and even numbers upto a number specified by the user.
+- **J25 Q3(b)(ii) (5):** Write program in Python to check whether a number entered by the user is prime or not.
+- **D25 Q4(b) (10):** Write a Python code to combine two lists containing strings. Use this program to print the string with maximum vowels from the combined list.
+- **D25 Q5(a) (10):** What is a class in Python? Create a class circle that represents a circle containing methods namely "area" and "perimeter"? The perimeter method returns perimeter and area method returns area of the circle. Display results for methods in the given class "Circle".
+- **J26 Q1(e) (5):** Describe the program structure of a python program using suitable block diagram.
+- **J26 Q4(b) (10):** What is an exception? How is it handled in Python? Illustrate exception handling in Python with suitable code.
+- **J26 Q5(a) (10):** What is inheritance in Python? Create a Parent class containing two methods and a child class containing its own methods. Write a Python code to inherit both methods from parent to child class.
+
+---
+
+## Trend notes (for revision planning)
+
+- **Never skipped:** Co-routines, Package/Module.
+- **Rarely skipped:** Call by value/reference (7/8), Mutable vs Immutable / List-Tuple (7/8), Python file handling (6/8), Overloading/Overriding (5/8).
+- **Recent papers (D25, J26) trend:** more OOP (class, inheritance), exception handling, Python libraries (TensorFlow/Keras, NumPy/Matplotlib), struct-based C programs, plus the usual coroutine/decorator/generator short notes.
+- **DB connectivity** appeared in D21, D22, D23 and J25, but not in J24, D24, D25 or J26. Lower priority, but not safe to skip.
